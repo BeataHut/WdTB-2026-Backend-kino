@@ -10,3 +10,24 @@ insert into user_account (email, display_name, role, created_at) values
 -- LAB 01: Wasze konta (zmieńcie na swoje dane, rola USER)
 -- insert into user_account (email, display_name, role, created_at) values
 --     ('imie.nazwisko@student.merito.pl', 'Imię', 'USER', current_timestamp);
+
+-- Movies
+INSERT INTO movie (title, genre, duration, release_year, director)
+VALUES
+    ('The Matrix', 'Sci-Fi', 136, 1999, 'Lana Wachowski'),
+    ('Shrek', 'Animation', 90, 2001, 'Andrew Adamson'),
+    ('Inception', 'Sci-Fi', 148, 2010, 'Christopher Nolan');
+
+-- Screenings
+INSERT INTO screening (start_time, hall_number, available_seats, ticket_price, language)
+VALUES
+    ('2026-11-01 16:00:00', 1, 100, 29.99, 'English'),
+    ('2026-11-01 18:30:00', 2, 80, 34.50, 'Polish'),
+    ('2026-11-02 20:00:00', 1, 60, 32.00, 'English');
+
+-- Reservations
+INSERT INTO reservation (customer_name, customer_email, number_of_tickets, reservation_date, payment_method)
+VALUES
+    ('Anna Kowalska', 'anna@example.com', 2, '2026-10-24 10:00:00', 'Card'),
+    ('John Smith', 'john@example.com', 3, '2026-10-24 11:30:00', 'Cash'),
+    ('Emma Brown', 'emma@example.com', 1, '2026-10-24 12:15:00', 'Card');
