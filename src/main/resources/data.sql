@@ -19,11 +19,11 @@ VALUES
     ('Inception', 'Sci-Fi', 148, 2010, 'Christopher Nolan');
 
 -- Screenings
-INSERT INTO screening (start_time, hall_number, available_seats, ticket_price, language)
+INSERT INTO screening (start_time, hall_number, available_seats, ticket_price, language, movie_id)
 VALUES
-    ('2026-11-01 16:00:00', 1, 100, 29.99, 'English'),
-    ('2026-11-01 18:30:00', 2, 80, 34.50, 'Polish'),
-    ('2026-11-02 20:00:00', 1, 60, 32.00, 'English');
+    ('2026-11-01 16:00:00', 1, 100, 29.99, 'English', 1),
+    ('2026-11-01 18:30:00', 2, 80, 34.50, 'Polish', 2),
+    ('2026-11-02 20:00:00', 1, 60, 32.00, 'English', 3);
 
 -- Reservations
 INSERT INTO reservation (customer_name, customer_email, number_of_tickets, reservation_date, payment_method)

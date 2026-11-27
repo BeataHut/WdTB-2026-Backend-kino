@@ -8,6 +8,10 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Column;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import jakarta.persistence.ManyToOne;
+import jakarta.persistence.FetchType;
+import jakarta.persistence.JoinColumn;
+import pl.wsb.kino.movie.entity.Movie;
 
 @Entity
 @Table(name = "screening")
@@ -31,7 +35,23 @@ public class Screening {
 
     @Column(name = "language")
     private String language;
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "movie_id", nullable = false)
+    private Movie movie;
 
     public Screening() {
+    }
+    public Screening(LocalDateTime startTime, Integer hallNumber,
+                     Integer availableSeats, BigDecimal ticketPrice,
+                     String language, Movie movie) {
+        this.startTime = startTime;
+        this.hallNumber = hallNumber;
+        this.availableSeats = availableSeats;
+        this.ticketPrice = ticketPrice;
+        this.language = language;
+        this.movie = movie;
+    }
+    public Movie getMovie() {
+        return movie;
     }
 }
