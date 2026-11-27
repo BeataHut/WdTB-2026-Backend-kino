@@ -1,4 +1,4 @@
-package pl.wsb.kino.entity;
+package pl.wsb.kino.movie;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
