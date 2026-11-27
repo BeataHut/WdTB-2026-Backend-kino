@@ -1,4 +1,4 @@
-package pl.wsb.kino.reservation;
+package pl.wsb.kino.reservation.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
