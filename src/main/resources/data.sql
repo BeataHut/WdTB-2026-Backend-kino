@@ -4,13 +4,12 @@
 insert into user_account (email, display_name, role, created_at) values
     ('wrx81689@student.wroclaw.merito.pl',   'Beata',   'USER',    current_timestamp),
     ('wrx81700@student.wroclaw.merito.pl',  'Jakub',  'USER',    current_timestamp),
-    ('imie.nazwisko@student.merito.pl', 'imie', USER,current_timestamp),
     ('firma@example.com',       'Firma', 'PARTNER', current_timestamp),
     ('admin@example.com',       'Admin', 'ADMIN',   current_timestamp);
--- dopisanie przykładowego konta (wymóg dla LAB 1 - projekt jest dwuosobowy
+
 -- LAB 01: Wasze konta (zmieńcie na swoje dane, rola USER)
--- insert into user_account (email, display_name, role, created_at) values
---     ('imie.nazwisko@student.merito.pl', 'Imię', 'USER', current_timestamp);
+insert into user_account (email, display_name, role, created_at) values
+('imie.nazwisko@student.merito.pl', 'Imię', 'USER', current_timestamp);
 
 -- Movies
 INSERT INTO movie (title, genre, duration, release_year, director)
