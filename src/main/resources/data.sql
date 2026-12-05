@@ -31,3 +31,9 @@ VALUES
     ('Anna Kowalska', 'anna@example.com', 2, '2026-10-24 10:00:00', 'Card'),
     ('John Smith', 'john@example.com', 3, '2026-10-24 11:30:00', 'Cash'),
     ('Emma Brown', 'emma@example.com', 1, '2026-10-24 12:15:00', 'Card');
+
+INSERT INTO customer (first_name, last_name, email, phone_number, registration_date)
+VALUES
+    ('Anna', 'Kowalska', 'anna.kowalska@example.com', '501123456', '2026-10-01'),
+    ('Jan', 'Nowak', 'jan.nowak@example.com', '502234567', '2026-10-05'),
+    ('Maria', 'Wiśniewska', 'maria.wisniewska@example.com', '503345678', '2026-10-10');
