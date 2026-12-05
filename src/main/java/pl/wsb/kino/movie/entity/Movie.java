@@ -32,4 +32,7 @@ public class Movie {
 
     public Movie() {
     }
+    public String getGenre() {
+        return genre;
+    }
 }

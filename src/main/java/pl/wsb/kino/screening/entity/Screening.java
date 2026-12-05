@@ -12,7 +12,6 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.FetchType;
 import jakarta.persistence.JoinColumn;
 import pl.wsb.kino.movie.entity.Movie;
-
 @Entity
 @Table(name = "screening")
 public class Screening {
@@ -53,5 +52,8 @@ public class Screening {
     }
     public Movie getMovie() {
         return movie;
+    }
+    public LocalDateTime getStartTime() {
+        return startTime;
     }
 }
